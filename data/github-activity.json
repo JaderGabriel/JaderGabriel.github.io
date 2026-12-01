@@ -1,7 +1,7 @@
 {
   "user": "JaderGabriel",
   "profile_url": "https://github.com/JaderGabriel",
-  "updated_at": "2026-11-30T08:06:22Z",
+  "updated_at": "2026-12-01T01:53:13Z",
   "profile": {
     "public_repos": 36,
     "followers": 7,
@@ -13,7 +13,7 @@
     "prs_open": 1
   },
   "window_30d": {
-    "pushes": 244,
+    "pushes": 270,
     "commits": 0,
     "prs": 6,
     "reviews": 0,
@@ -21,16 +21,11 @@
     "stars": 0
   },
   "window_7d": {
-    "pushes": 244,
+    "pushes": 270,
     "prs": 6,
     "reviews": 0
   },
   "heatmap": [
-    {
-      "date": "2026-09-08",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2026-09-09",
       "count": 0,
@@ -408,22 +403,22 @@
     },
     {
       "date": "2026-11-23",
-      "count": 12,
-      "level": 4
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-11-24",
-      "count": 54,
-      "level": 4
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-11-25",
-      "count": 31,
+      "count": 16,
       "level": 4
     },
     {
       "date": "2026-11-26",
-      "count": 57,
+      "count": 54,
       "level": 4
     },
     {
@@ -433,16 +428,21 @@
     },
     {
       "date": "2026-11-28",
-      "count": 111,
+      "count": 182,
       "level": 4
     },
     {
       "date": "2026-11-29",
-      "count": 17,
+      "count": 23,
       "level": 4
     },
     {
       "date": "2026-11-30",
+      "count": 11,
+      "level": 4
+    },
+    {
+      "date": "2026-12-01",
       "count": 0,
       "level": 0
     }
@@ -450,100 +450,100 @@
   "recent": [
     {
       "type": "push",
-      "repo": "i-Educar/i-educar-almoxarifado-escolar-package",
-      "url": "https://github.com/i-Educar/i-educar-almoxarifado-escolar-package",
-      "at": "2026-11-28T04:37:03Z",
+      "repo": "i-Educar/i-educar",
+      "url": "https://github.com/i-Educar/i-educar",
+      "at": "2026-11-29T01:25:49Z",
+      "detail": "0 commit(s)"
+    },
+    {
+      "type": "push",
+      "repo": "i-Educar/i-educar-laguna-ambiente-package",
+      "url": "https://github.com/i-Educar/i-educar-laguna-ambiente-package",
+      "at": "2026-11-28T20:56:08Z",
+      "detail": "0 commit(s)"
+    },
+    {
+      "type": "push",
+      "repo": "i-Educar/i-educar",
+      "url": "https://github.com/i-Educar/i-educar",
+      "at": "2026-11-28T18:01:23Z",
+      "detail": "0 commit(s)"
+    },
+    {
+      "type": "push",
+      "repo": "serventecieducar/i-educar",
+      "url": "https://github.com/serventecieducar/i-educar",
+      "at": "2026-11-28T18:01:22Z",
+      "detail": "0 commit(s)"
+    },
+    {
+      "type": "push",
+      "repo": "i-Educar/i-educar-laguna-ambiente-package",
+      "url": "https://github.com/i-Educar/i-educar-laguna-ambiente-package",
+      "at": "2026-11-28T17:48:46Z",
       "detail": "0 commit(s)"
     },
     {
       "type": "push",
       "repo": "i-Educar/i-educar-biblioteca-package",
       "url": "https://github.com/i-Educar/i-educar-biblioteca-package",
-      "at": "2026-11-28T03:27:15Z",
+      "at": "2026-11-28T17:31:45Z",
       "detail": "0 commit(s)"
     },
     {
       "type": "push",
-      "repo": "i-Educar/i-educar-horario-automatico-package",
-      "url": "https://github.com/i-Educar/i-educar-horario-automatico-package",
-      "at": "2026-11-28T03:20:25Z",
-      "detail": "0 commit(s)"
-    },
-    {
-      "type": "push",
-      "repo": "JaderGabriel/i-educar-educacenso-import-package",
-      "url": "https://github.com/JaderGabriel/i-educar-educacenso-import-package",
-      "at": "2026-11-28T03:20:13Z",
+      "repo": "i-Educar/i-educar",
+      "url": "https://github.com/i-Educar/i-educar",
+      "at": "2026-11-28T18:50:35Z",
       "detail": "0 commit(s)"
     },
     {
       "type": "push",
       "repo": "i-Educar/i-educar-laguna-ambiente-package",
       "url": "https://github.com/i-Educar/i-educar-laguna-ambiente-package",
-      "at": "2026-11-28T03:11:25Z",
+      "at": "2026-11-28T18:36:21Z",
       "detail": "0 commit(s)"
     },
     {
       "type": "push",
-      "repo": "i-Educar/i-educar-busca-ativa-package",
-      "url": "https://github.com/i-Educar/i-educar-busca-ativa-package",
-      "at": "2026-11-28T01:10:40Z",
+      "repo": "i-Educar/i-educar-advreport-package",
+      "url": "https://github.com/i-Educar/i-educar-advreport-package",
+      "at": "2026-11-29T18:33:24Z",
       "detail": "0 commit(s)"
     },
     {
       "type": "push",
-      "repo": "i-Educar/i-educar-exportacao-unificada-package",
-      "url": "https://github.com/i-Educar/i-educar-exportacao-unificada-package",
-      "at": "2026-11-28T01:10:24Z",
+      "repo": "i-Educar/i-educar-transporte-escolar-v2-package",
+      "url": "https://github.com/i-Educar/i-educar-transporte-escolar-v2-package",
+      "at": "2026-11-29T18:30:35Z",
       "detail": "0 commit(s)"
     },
     {
       "type": "push",
-      "repo": "i-Educar/i-educar-laguna-ambiente-package",
-      "url": "https://github.com/i-Educar/i-educar-laguna-ambiente-package",
-      "at": "2026-11-28T03:06:36Z",
+      "repo": "i-Educar/i-educar-eventos-formacao-package",
+      "url": "https://github.com/i-Educar/i-educar-eventos-formacao-package",
+      "at": "2026-11-28T17:12:22Z",
       "detail": "0 commit(s)"
     },
     {
       "type": "push",
-      "repo": "i-Educar/i-educar-exportacao-unificada-package",
-      "url": "https://github.com/i-Educar/i-educar-exportacao-unificada-package",
-      "at": "2026-11-28T03:06:30Z",
-      "detail": "0 commit(s)"
-    },
-    {
-      "type": "push",
-      "repo": "i-Educar/i-educar-escolar-aderencia-package",
-      "url": "https://github.com/i-Educar/i-educar-escolar-aderencia-package",
-      "at": "2026-11-28T03:06:24Z",
-      "detail": "0 commit(s)"
-    },
-    {
-      "type": "push",
-      "repo": "i-Educar/i-educar-atendimento-estudante-package",
-      "url": "https://github.com/i-Educar/i-educar-atendimento-estudante-package",
-      "at": "2026-11-28T03:03:22Z",
-      "detail": "0 commit(s)"
-    },
-    {
-      "type": "push",
-      "repo": "i-Educar/i-educar-rh-educacional-package",
-      "url": "https://github.com/i-Educar/i-educar-rh-educacional-package",
-      "at": "2026-11-29T17:51:45Z",
-      "detail": "0 commit(s)"
-    },
-    {
-      "type": "push",
-      "repo": "i-Educar/i-educar-almoxarifado-escolar-package",
-      "url": "https://github.com/i-Educar/i-educar-almoxarifado-escolar-package",
-      "at": "2026-11-28T01:00:04Z",
+      "repo": "i-Educar/i-educar",
+      "url": "https://github.com/i-Educar/i-educar",
+      "at": "2026-11-28T18:24:58Z",
       "detail": "0 commit(s)"
     },
     {
       "type": "push",
       "repo": "i-Educar/i-educar-assinatura-digital-package",
       "url": "https://github.com/i-Educar/i-educar-assinatura-digital-package",
-      "at": "2026-11-29T17:47:14Z",
+      "at": "2026-11-28T16:42:42Z",
+      "detail": "0 commit(s)"
+    },
+    {
+      "type": "push",
+      "repo": "i-Educar/i-educar-laguna-ambiente-package",
+      "url": "https://github.com/i-Educar/i-educar-laguna-ambiente-package",
+      "at": "2026-11-28T16:35:37Z",
       "detail": "0 commit(s)"
     }
   ],
